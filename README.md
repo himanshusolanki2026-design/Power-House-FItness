@@ -27,5 +27,4 @@ Works perfectly on desktop, tablet, and mobile devices.
 Himanshu Solanki
 
 ## 👨‍💻 Author
-Krishna Solanki
-[19:51, 7/31/2026] himanshu solanki: #power-House Fitness
+himanshu solanki: #power-House Fitness
